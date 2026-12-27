@@ -1,0 +1,84 @@
+{
+  "best_model": "RandomForestClassifier",
+  "train_size": 4256,
+  "test_size": 1064,
+  "cv_results": [
+    {
+      "model": "Простое правило (alcohol >= 11%)",
+      "roc_auc_mean": NaN,
+      "roc_auc_std": NaN,
+      "pr_auc_mean": NaN,
+      "f1_mean": 0.6164639158648816,
+      "accuracy_mean": 0.6271194341923062
+    },
+    {
+      "model": "LogisticRegression",
+      "roc_auc_mean": 0.8041277101099643,
+      "roc_auc_std": 0.013334478741659252,
+      "pr_auc_mean": 0.8682694046944267,
+      "f1_mean": 0.8024996541593012,
+      "accuracy_mean": 0.7431831096252406
+    },
+    {
+      "model": "RandomForestClassifier",
+      "roc_auc_mean": 0.8382063329366026,
+      "roc_auc_std": 0.011793697657260946,
+      "pr_auc_mean": 0.8944753734676526,
+      "f1_mean": 0.8208027285447799,
+      "accuracy_mean": 0.7699679471265508
+    }
+  ],
+  "test_results": [
+    {
+      "model": "Простое правило (alcohol >= 11%)",
+      "roc_auc": 0.6708844522914875,
+      "roc_auc_ci95": "[0.645; 0.697]",
+      "pr_auc": 0.7346056582898688,
+      "f1": 0.6175908221797323,
+      "accuracy": 0.6240601503759399
+    },
+    {
+      "model": "LogisticRegression",
+      "roc_auc": 0.8144966574614815,
+      "roc_auc_ci95": "[0.788; 0.839]",
+      "pr_auc": 0.8740332956049744,
+      "f1": 0.8124557678697806,
+      "accuracy": 0.7509398496240601
+    },
+    {
+      "model": "RandomForestClassifier",
+      "roc_auc": 0.8405428041106434,
+      "roc_auc_ci95": "[0.815; 0.864]",
+      "pr_auc": 0.8952209371209074,
+      "f1": 0.8214027476500362,
+      "accuracy": 0.7678571428571429
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "alcohol",
+      "importance": 0.12063281874839668,
+      "std": 0.006859844844248557
+    },
+    {
+      "feature": "volatile_acidity",
+      "importance": 0.048837656752229716,
+      "std": 0.0046777741098947695
+    },
+    {
+      "feature": "free_sulfur_dioxide",
+      "importance": 0.02907027630645731,
+      "std": 0.005261152503317983
+    },
+    {
+      "feature": "total_sulfur_dioxide",
+      "importance": 0.01771130426909332,
+      "std": 0.002711703894086434
+    },
+    {
+      "feature": "sulphates",
+      "importance": 0.01740006337996298,
+      "std": 0.0031040057844796813
+    }
+  ]
+}
