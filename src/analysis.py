@@ -158,10 +158,12 @@ def save_eda_charts(df: pd.DataFrame, reports_dir: Path = REPORTS_DIR) -> list[P
     fig, axes = plt.subplots(1, 2, figsize=(11, 4))
     sns.boxplot(data=df, x="target", y="alcohol", ax=axes[0])
     axes[0].set_title("Крепость (alcohol) для обычных (0) и хороших (1) вин")
+    axes[0].set_xticks([0, 1])
     axes[0].set_xticklabels(["Обычное (0)", "Хорошее (1)"])
 
     sns.boxplot(data=df, x="target", y="volatile_acidity", ax=axes[1])
     axes[1].set_title("Летучая кислотность (volatile_acidity) по классам")
+    axes[1].set_xticks([0, 1])
     axes[1].set_xticklabels(["Обычное (0)", "Хорошее (1)"])
     plt.tight_layout()
     p2 = reports_dir / "02_alcohol_and_acidity.png"
