@@ -5,9 +5,9 @@
   "cv_results": [
     {
       "model": "Простое правило (alcohol >= 11%)",
-      "roc_auc_mean": NaN,
-      "roc_auc_std": NaN,
-      "pr_auc_mean": NaN,
+      "roc_auc_mean": 0.6771122719136391,
+      "roc_auc_std": 0.013976917336813242,
+      "pr_auc_mean": 0.7409443781595133,
       "f1_mean": 0.6164639158648816,
       "accuracy_mean": 0.6271194341923062
     },

@@ -34,7 +34,7 @@ from src.features import build_preprocessor
 plt.rcParams["axes.unicode_minus"] = False
 
 
-class AlcoholRuleBaseline(BaseEstimator, ClassifierMixin):
+class AlcoholRuleBaseline(ClassifierMixin, BaseEstimator):
     """Простое правило для сравнения: считать хорошим вино с крепостью >= порога."""
 
     def __init__(self, threshold: float = BASELINE_ALCOHOL):
